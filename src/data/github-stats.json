@@ -2,60 +2,60 @@
   "userName": "Riccardo Gabellone",
   "userBio": "I used to be shy about using AI autocompletion, a while ago. \r\nNow I mostly code with automatic programming.",
   "userAvatarUrl": "https://avatars.githubusercontent.com/u/56584159?v=4",
-  "commitsCount": 2752,
+  "commitsCount": 2940,
   "ownedRepoCount": 30,
   "contributedReposCount": 26,
-  "prCount": 186,
+  "prCount": 192,
   "issuesCount": 5,
   "followers": 23,
   "languages": [
     {
       "name": "Python",
-      "percentage": 34.9
+      "percentage": 31.2
     },
     {
       "name": "C++",
-      "percentage": 25.8
+      "percentage": 23.3
     },
     {
       "name": "TypeScript",
-      "percentage": 11.7
-    },
-    {
-      "name": "Kotlin",
-      "percentage": 5.5
-    },
-    {
-      "name": "Rust",
-      "percentage": 4.9
+      "percentage": 14
     },
     {
       "name": "JavaScript",
-      "percentage": 4.5
+      "percentage": 9.8
+    },
+    {
+      "name": "Kotlin",
+      "percentage": 4.9
+    },
+    {
+      "name": "Rust",
+      "percentage": 4.4
     },
     {
       "name": "Dart",
-      "percentage": 4.2
-    },
-    {
-      "name": "Cypher",
-      "percentage": 1.9
-    },
-    {
-      "name": "Gherkin",
-      "percentage": 1.7
+      "percentage": 3.7
     },
     {
       "name": "Shell",
+      "percentage": 2.1
+    },
+    {
+      "name": "Cypher",
+      "percentage": 1.7
+    },
+    {
+      "name": "Gherkin",
       "percentage": 1.5
     }
   ],
-  "lastUpdated": "2026-11-28T23:25:16.139Z",
+  "lastUpdated": "2026-12-05T23:25:05.140Z",
   "contributionData": {
     "years": [
       {
         "year": "2026",
-        "total": 2784
+        "total": 2978
       },
       {
         "year": "2025",
@@ -88,6 +88,26 @@
     ],
     "contributions": [
       {
+        "date": "2026-12-02",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-11-29",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-11-28",
+        "intensity": "1",
+        "count": 0
+      },
+      {
         "date": "2026-11-27",
         "intensity": "1",
         "count": 0
@@ -108,13 +128,28 @@
         "count": 0
       },
       {
+        "date": "2026-11-23",
+        "intensity": "1",
+        "count": 0
+      },
+      {
         "date": "2026-11-22",
         "intensity": "1",
         "count": 0
       },
       {
+        "date": "2026-11-21",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-11-20",
+        "intensity": "1",
+        "count": 0
+      },
+      {
         "date": "2026-11-19",
-        "intensity": "2",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -123,8 +158,13 @@
         "count": 0
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-17",
         "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-11-16",
+        "intensity": "2",
         "count": 0
       },
       {
@@ -133,8 +173,18 @@
         "count": 0
       },
       {
+        "date": "2026-11-14",
+        "intensity": "1",
+        "count": 0
+      },
+      {
         "date": "2026-11-13",
         "intensity": "2",
+        "count": 0
+      },
+      {
+        "date": "2026-11-12",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -149,6 +199,16 @@
       },
       {
         "date": "2026-11-09",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-11-08",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-11-07",
         "intensity": "1",
         "count": 0
       },
@@ -173,7 +233,27 @@
         "count": 0
       },
       {
+        "date": "2026-11-02",
+        "intensity": "1",
+        "count": 0
+      },
+      {
         "date": "2026-11-01",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-10-30",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-10-29",
+        "intensity": "1",
+        "count": 0
+      },
+      {
+        "date": "2026-10-28",
         "intensity": "1",
         "count": 0
       },
@@ -424,7 +504,7 @@
       },
       {
         "date": "2026-08-03",
-        "intensity": "2",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -464,7 +544,7 @@
       },
       {
         "date": "2026-07-21",
-        "intensity": "3",
+        "intensity": "2",
         "count": 0
       },
       {
@@ -614,7 +694,7 @@
       },
       {
         "date": "2026-06-04",
-        "intensity": "2",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -639,7 +719,7 @@
       },
       {
         "date": "2026-05-24",
-        "intensity": "3",
+        "intensity": "2",
         "count": 0
       },
       {
@@ -694,12 +774,12 @@
       },
       {
         "date": "2026-05-06",
-        "intensity": "3",
+        "intensity": "2",
         "count": 0
       },
       {
         "date": "2026-05-05",
-        "intensity": "2",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -709,7 +789,7 @@
       },
       {
         "date": "2026-05-03",
-        "intensity": "2",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -819,7 +899,7 @@
       },
       {
         "date": "2026-04-09",
-        "intensity": "3",
+        "intensity": "2",
         "count": 0
       },
       {
@@ -844,7 +924,7 @@
       },
       {
         "date": "2026-03-26",
-        "intensity": "2",
+        "intensity": "1",
         "count": 0
       },
       {
@@ -1065,7 +1145,7 @@
       {
         "date": "2026-01-03",
         "intensity": "0",
-        "count": 2784
+        "count": 2978
       },
       {
         "date": "2025-12-21",
@@ -4514,5 +4594,5 @@
       }
     ]
   },
-  "fetchedAt": "2026-11-29T14:11:41.360Z"
+  "fetchedAt": "2026-12-06T14:21:26.550Z"
 }
